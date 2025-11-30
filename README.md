@@ -1,70 +1,138 @@
-# Getting Started with Create React App
+📘 COMP3123 – Assignment 2
+==========================
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ReactJS Frontend for Employee Management System
+-----------------------------------------------
 
-## Available Scripts
+This repository contains the **Assignment 2 (Frontend)** for the Employee Management System.It consumes the **Node/Express + MongoDB backend from Assignment 1** and provides a fully functional user interface built with **React**, **React-Bootstrap**, **Axios**, and **React Router**.
 
-In the project directory, you can run:
+🚀 Features
+-----------
 
-### `npm start`
+###  Authentication
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+*   Login using email & password
+    
+*   Signup page for creating new users
+    
+*   Authentication stored in context
+    
+*   Protected routes using
+    
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Employee Management (CRUD)
 
-### `npm test`
+*   List all employees
+    
+*   View employee details
+    
+*   Add new employee
+    
+*   Edit existing employee
+    
+*   Delete employee
+    
+*   Upload **profile pictures** using FormData
+    
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+###  Employee Search
 
-### `npm run build`
+*   Filter by **department**
+    
+*   Filter by **position**
+    
+*   Clear button resets filters and reloads full list
+    
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+###  UI/UX
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+*   Built with **React-Bootstrap** components
+    
+*   Responsive layout
+    
+*   Clean navbar with logout
+    
+*   Class + function components
+    
+*   Validation + error messages
+    
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+🛠️ Tech Stack
+--------------
 
-### `npm run eject`
+| Technology              | Usage                                                             |
+| ----------------------- | ----------------------------------------------------------------- |
+| **React**               | Frontend UI                                                       |
+| **React Router**        | Page navigation                                                   |
+| **Axios**               | API communication                                                 |
+| **React-Bootstrap**     | UI components                                                     |
+| **Context API**         | Authentication state                                              |
+| **Class Components**    | EmployeeTable component                                           |
+| **Function Components** | All pages & navbar                                                |
+| **Hooks**               | `useState`, `useEffect`, `useContext`, `useNavigate`, `useParams` |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🔗 Backend API Used (Assignment 1)
+----------------------------------
+| Method | Endpoint                        | Purpose            |
+| ------ | ------------------------------- | ------------------ |
+| POST   | `/api/v1/user/signup`           | Register user      |
+| POST   | `/api/v1/user/login`            | Login              |
+| GET    | `/api/v1/emp/employees`         | List all employees |
+| GET    | `/api/v1/emp/employees/search`  | Search employees   |
+| POST   | `/api/v1/emp/employees`         | Create employee    |
+| GET    | `/api/v1/emp/employees/:eid`    | Get employee by ID |
+| PUT    | `/api/v1/emp/employees/:eid`    | Update employee    |
+| DELETE | `/api/v1/emp/employees?eid=xxx` | Delete employee    |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+⚙️ Environment Setup
+--------------------
 
-## Learn More
+Create a .env file in the root:
+`
+REACT_APP_API_BASE_URL=http://localhost:3000/api/v1   `
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+When deploying (Vercel), update the URL accordingly.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+▶️ Running the Project (Local)
+------------------------------
+``` bash
+npm install
+    
+npm start
+    
+http://localhost:3001
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Make sure your **backend** is also running.
 
-### Analyzing the Bundle Size
+🧪 React Concepts Used (Required for Assignment)
+------------------------------------------------
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+| Concept                   | Where Used                                                        |
+| ------------------------- | ----------------------------------------------------------------- |
+| **State**                 | Login, Signup, List, Form pages                                   |
+| **Props**                 | EmployeeTable receives employee data + actions                    |
+| **Hooks**                 | `useState`, `useEffect`, `useContext`, `useNavigate`, `useParams` |
+| **React Router**          | All routing in `App.js`                                           |
+| **Class Component**       | `EmployeeTable.js`                                                |
+| **Function Components**   | All pages & navbar                                                |
+| **Axios**                 | All API requests through `client.js`                              |
+| **Material/Bootstrap UI** | React-Bootstrap everywhere                                        |
+| **Context API**           | AuthContext for handling login state                              |
 
-### Making a Progressive Web App
+🏁 Final Notes
+--------------
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+*   Fully meets **Assignment 2** requirements
+    
+*   Works with Assignment 1 backend
+    
+*   Clean commit history
+    
+*   Responsive UI with working CRUD + search + login/logout
+    
+*   Supports image upload
+    
