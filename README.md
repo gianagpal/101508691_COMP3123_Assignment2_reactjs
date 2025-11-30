@@ -123,6 +123,15 @@ Make sure your **backend** is also running.
 | **Material/Bootstrap UI** | React-Bootstrap everywhere                                        |
 | **Context API**           | AuthContext for handling login state                              |
 
+## 🌐 Live Demo
+
+Frontend (Assignment 2) deployed on Vercel:  
+https://101508691-comp3123-assignment2-reac.vercel.app
+
+
+Backend API used:  
+https://one01508691-comp3123-assignment1.onrender.com/api/v1
+
 🏁 Final Notes
 --------------
 
